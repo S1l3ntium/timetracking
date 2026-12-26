@@ -1,0 +1,14 @@
+# Local reports and supporting evidence
+/reports/
+/report.md
+/evidence.md
+
+# Local configuration
+.env
+.env.*
+.venv/
+
+# macOS and Python
+.DS_Store
+__pycache__/
+*.py[cod]
