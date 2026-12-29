@@ -12,3 +12,33 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+
+# Private settings, generated files, local tracker dumps and legacy exports
+/.local/
+/.demo/
+config.json
+mapping.json
+ru.json
+tracker-tasks*.json
+timesheet*.json
+commits.json
+moves.json
+need_ru.json
+unmapped.md
+*.xlsx
+/work/
+/out/
+/archive/
+/архив/
+*.csv
+report.html
+*.jsonl
+*.log
+*.zip
+
+# Local approval material
+comments.json
+review.json
+approved-*.json
+import-*.js
+!tracker/import-snippet.js
