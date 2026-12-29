@@ -1,0 +1,21 @@
+{
+  "title": "Табель по Git",
+  "period": {"week": "current"},
+  "timezone_hours": 3,
+  "authors": [],
+  "projects": [],
+  "calendar": {"holidays": {}, "short_days": [], "working_weekends": []},
+  "rules": {
+    "day_hours": 8, "ramp": 1, "lunch": 1, "lunch_from": 6,
+    "night_until": "08:00", "late_return_after": "20:00", "gap": 3,
+    "min_ot": 0.5, "weekday_ot_cap": 2,
+    "fill_norm": false, "spread_long_days": false, "spread_per_day": 2,
+    "push_move": {
+      "enabled": false, "max_hour": 11, "min_lines": 50,
+      "lines_per_hour": 250, "cap_weekday": 4, "cap_weekend": 6
+    }
+  },
+  "push_spread": {},
+  "manual_estimates": [],
+  "tracker_export": "tracker-tasks.json"
+}
